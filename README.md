@@ -28,7 +28,7 @@ Create a file named `config.js` in the root of the extension folder:
 
 ```js
 // config.js
-const GITHUB_TOKEN = "ghp_your_personal_access_token_here";
+const GITHUB_TOKEN = "your_personal_access_token_here"; // with repo access.
 const GITHUB_USERNAME = "your_github_username";
 const GITHUB_REPO = "your_repo_name";
 ```
